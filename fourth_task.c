@@ -4,15 +4,16 @@
 int main()
 {
     // declare  variable, set its value to 1
-
-    // create a while loop that runs while the variable is less than or equal to 20
+     int a=1;
+    while(a<20)
     {
-
         // increment the variable by 1
-
+        a=a+1;
         // print the value of the variable
+        printf("%d",a);
 
-    } //this is the end of the body of the while loop, it keeps looping back to the while statement, while the condition is true
+    } 
+    
 
     // you can put breakpoints on the closing curly brace of the while loop to see how it loops back to the while statement and checks the condition again
     // you can also put breakpoints on the increment statement to see how the variable changes each time through the loop
